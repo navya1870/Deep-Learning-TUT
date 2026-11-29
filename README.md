@@ -30,39 +30,24 @@ A Deep Learning project developed as part of my hands-on practice with **Percept
 ## Run Locally
 
 1. Clone the repository:
+   ```bash
    git clone YOUR_REPOSITORY_LINK
+   ```
 
 2. Navigate to the project directory:
+   ```bash
    cd Iris_Project
+   ```
 
 3. Install dependencies:
+   ```bash
    pip install -r requirements.txt
-  
+   ```
+
 4. Run the application:
+   ```bash
    streamlit run app.py
+   ```
 
 ##  Author
 Navya Jain
-
-## ▶️ Run Locally
-
-1. Clone the repository:
-   ```bash
-   git clone YOUR_REPOSITORY_LINK
-   ```
-
-2. Navigate to the project directory:
-   ```bash
-   cd Iris_Project
-   ```
-
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. Run the application:
-   ```bash
-   streamlit run app.py
-   ```
-
