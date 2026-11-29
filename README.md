@@ -31,7 +31,7 @@ A Deep Learning project developed as part of my hands-on practice with **Percept
 
 1. Clone the repository:
    ```bash
-   git clone YOUR_REPOSITORY_LINK
+   git clone https://github.com/navya1870/Deep-Learning-TUT.git
    ```
 
 2. Navigate to the project directory:
@@ -46,7 +46,7 @@ A Deep Learning project developed as part of my hands-on practice with **Percept
 
 4. Run the application:
    ```bash
-   streamlit run app.py
+   streamlit run model.py
    ```
 
 ##  Author
