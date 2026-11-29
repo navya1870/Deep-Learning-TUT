@@ -36,7 +36,7 @@ A Deep Learning project developed as part of my hands-on practice with **Percept
 
 2. Navigate to the project directory:
    ```bash
-   cd Iris_Project
+   cd ANN_project
    ```
 
 3. Install dependencies:
