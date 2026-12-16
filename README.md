@@ -36,7 +36,7 @@ A Deep Learning project developed as part of my hands-on practice with **Percept
 
 2. Navigate to the project directory:
    ```bash
-   cd ANN_project
+   cd Deep-Learning-TUT
    ```
 
 3. Install dependencies:
