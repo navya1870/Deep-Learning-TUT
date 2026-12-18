@@ -50,4 +50,4 @@ A Deep Learning project developed as part of my hands-on practice with **Percept
    ```
 
 ##  Author
-Navya Jain
+Navya
